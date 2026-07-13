@@ -9,8 +9,8 @@ import matplotlib.pyplot as plt
 # INPUT VALUES
 
 n1 = float(input("enter the refractive index of MEDIUM 1:"))        # Refractive index of medium 1
-n2 = float(input("enter the refractive index of MEDIUM 2:"))       # Refrcative index of medium 2
-i_deg = float(input("enter the angle of incidence in degrees:"))      # Angle of incidence in degrees
+n2 = float(input("enter the refractive index of MEDIUM 2:"))        # Refrcative index of medium 2
+i_deg = float(input("enter the angle of incidence in degrees:"))    # Angle of incidence in degrees
 
 i_rad = np.radians(i_deg)
 
